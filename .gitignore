@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+test/samples/bin/
+test/samples/bin_O2/
+test/samples/bin_O3/
+test/samples/bin_pie/
+*.o

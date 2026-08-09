@@ -1,0 +1,2 @@
+PySide6>=6.0
+capstone>=5.0
