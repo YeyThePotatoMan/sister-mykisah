@@ -3,6 +3,9 @@ __pycache__/
 venv/
 .venv/
 
+AGENTS.md
+SPECS.md
+
 test/samples/bin/
 test/samples/bin_O2/
 test/samples/bin_O3/
